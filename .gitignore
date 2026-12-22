@@ -1,0 +1,7 @@
+# made by the plugin on your computer; these hold the names of your notes
+places.json
+touches.json
+data.json
+
+.DS_Store
+*.zip
