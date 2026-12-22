@@ -16,7 +16,7 @@
 
 You need Obsidian 1.8.7 or newer.
 
-1. Get the plugin. On its [GitHub page](https://github.com/aaryan-aistrike/anime-galaxy-obsidian), click **Code → Download ZIP** and unzip it. Rename the folder from `anime-galaxy-obsidian-main` to `anime-galaxy`. (If someone sent you `anime-galaxy.zip`, just unzip it.)
+1. Download [**anime-galaxy.zip**](https://github.com/aaryan-aistrike/anime-galaxy-obsidian/releases/latest/download/anime-galaxy.zip) and unzip it. You get a folder called `anime-galaxy`.
 2. Put the whole folder into your vault, here: `YourVault/.obsidian/plugins/anime-galaxy`
    - `.obsidian` is a hidden folder. On a Mac, press `Cmd + Shift + .` in Finder to see it. On Windows, turn on **View → Show → Hidden items**.
    - Or let Obsidian open it for you: **Settings → Community plugins**, then the folder icon next to *Installed plugins*.
@@ -27,7 +27,7 @@ You need Obsidian 1.8.7 or newer.
 
 The first time, it works out where every note belongs. That takes a few seconds, or up to half a minute for a very big vault. After that it opens straight away, and your notes stay where they are.
 
-**To update:** replace `main.js`, `manifest.json` and `styles.css`, then turn the plugin off and on.
+**To update:** download the new zip, replace `main.js`, `manifest.json` and `styles.css` in the plugin's folder, then turn the plugin off and on.
 **To remove:** uninstall it in *Community plugins*. Your notes are never changed.
 
 If you use git, this does steps 1 and 2 in one go:
